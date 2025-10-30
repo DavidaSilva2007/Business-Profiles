@@ -1,0 +1,8 @@
+InvestorID,Name,InvestorType,AvailableCapital,InterestSector,RiskTolerance,ROI_Expectation,ContactEmail,Active
+I001,Olivia Nguyen,Angel Investor,100000,Technology,Medium,12%,olivia.nguyen@email.com,True
+I002,Sunrise Ventures,VC Firm,2500000,Biotech,High,20%,contact@sunrisevc.com,True
+I003,Noah Brown,Individual,50000,Real Estate,Low,8%,noah.brown@email.com,True
+I004,BlueWave Capital,Private Equity,5000000,Energy,Medium,15%,info@bluewave.com,False
+I005,Emma Garcia,Individual,80000,Ecommerce,High,18%,emma.garcia@email.com,True
+I006,NextGen Fund,Institutional,10000000,AI,High,25%,invest@nextgenfund.com,True
+I007,Luke Wilson,Individual,30000,Healthcare,Low,10%,luke.wilson@email.com,False

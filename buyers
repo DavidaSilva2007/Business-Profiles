@@ -1,0 +1,8 @@
+BuyerID,Name,BuyerType,Budget,PreferredCategory,Location,ContactEmail,Active
+B001,Emily Carter,Individual,75000,Real Estate,New York,emily.carter@email.com,True
+B002,TechWorld Inc.,Company,500000,Electronics,San Francisco,contact@techworld.com,True
+B003,James Liu,Individual,20000,Art,Seattle,jamesliu@email.com,True
+B004,GreenLine Construction,Company,250000,Equipment,Dallas,info@greenline.com,False
+B005,Sarah Patel,Individual,45000,Jewelry,Chicago,sarah.patel@email.com,True
+B006,Urban Homes LLC,Company,1200000,Real Estate,Miami,sales@urbanhomes.com,True
+B007,Liam Rivera,Individual,15000,Furniture,Denver,liam.rivera@email.com,False

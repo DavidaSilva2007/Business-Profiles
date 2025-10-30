@@ -1,0 +1,20 @@
+import csv
+
+#Get all data from file
+def csv_data():
+    pass
+
+#Get specific data from file
+def csv_filtered_data():
+    pass
+
+#Main loop
+def main():
+   csv_data()
+
+#third commit
+
+
+# Run
+if __name__ == "__main__":
+    main()
